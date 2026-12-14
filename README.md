@@ -14,7 +14,7 @@ An interactive version of my Story 6 customer segmentation of Instacart shoppers
 - **Customer records** is a searchable, sortable table of individual customers. Hovering over the map in Explore segments also shows each customer's record.
 - **About** describes the data, the methods, and how to use the app.
 
-**Deployed app:** _add your Posit Connect Cloud link here_
+**Deployed app:** <https://connect.posit.cloud/techwin200/content/01a27342-082d-da45-81d8-61a43420982e>
 
 ## Files
 
